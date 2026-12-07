@@ -25,6 +25,8 @@ public class Theatre {
         show.addActor(actor1);
         show.addActor(actor2);
 
+
+
         opera.addActor(actor2);
         opera.addActor(actor3);
 
